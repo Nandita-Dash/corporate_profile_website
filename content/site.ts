@@ -1,0 +1,15 @@
+export type Service = { slug:string; eyebrow:string; title:string; short:string; description:string; capabilities:string[]; color:string }
+export type Project = { slug:string; name:string; sector:string; summary:string; result:string; image:string; accent:string }
+
+export const services: Service[] = [
+  { slug:'service-one', eyebrow:'01 / Editable placeholder', title:'[Service name to be provided]', short:'[Short service proposition to be provided]', description:'[Detailed description to be provided by Outpro.India. This space is intentionally editable so the final offering can be represented accurately.]', capabilities:['[Capability to be provided]','[Capability to be provided]','[Capability to be provided]'], color:'lime' },
+  { slug:'service-two', eyebrow:'02 / Editable placeholder', title:'[Service name to be provided]', short:'[Short service proposition to be provided]', description:'[Detailed description to be provided by Outpro.India. Replace this copy with the approved service narrative, audience and differentiators.]', capabilities:['[Capability to be provided]','[Capability to be provided]','[Capability to be provided]'], color:'ember' },
+  { slug:'service-three', eyebrow:'03 / Editable placeholder', title:'[Service name to be provided]', short:'[Short service proposition to be provided]', description:'[Detailed description to be provided by Outpro.India. Keep the copy outcome-focused and specific to the service.]', capabilities:['[Capability to be provided]','[Capability to be provided]','[Capability to be provided]'], color:'fog' },
+]
+export const projects: Project[] = [
+  { slug:'featured-project-one', name:'[Project name to be provided]', sector:'[Sector to be provided]', summary:'[Project summary to be provided]', result:'[KPI / result to be provided]', image:'/images/project-one.svg', accent:'lime' },
+  { slug:'featured-project-two', name:'[Project name to be provided]', sector:'[Sector to be provided]', summary:'[Project summary to be provided]', result:'[KPI / result to be provided]', image:'/images/project-two.svg', accent:'ember' },
+  { slug:'featured-project-three', name:'[Project name to be provided]', sector:'[Sector to be provided]', summary:'[Project summary to be provided]', result:'[KPI / result to be provided]', image:'/images/project-three.svg', accent:'fog' },
+]
+export const testimonials = [{ quote:'[Client testimonial to be provided]', name:'[Client name to be provided]', role:'[Role / company to be provided]', videoUrl:'' }, { quote:'[Client testimonial to be provided]', name:'[Client name to be provided]', role:'[Role / company to be provided]', videoUrl:'' }]
+export const team = [{ name:'[Leader name to be provided]', role:'[Leadership role to be provided]', bio:'[Short profile to be provided]' }, { name:'[Team member name to be provided]', role:'[Role to be provided]', bio:'[Short profile to be provided]' }, { name:'[Team member name to be provided]', role:'[Role to be provided]', bio:'[Short profile to be provided]' }]

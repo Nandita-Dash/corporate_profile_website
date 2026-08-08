@@ -1,0 +1,9 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql" url = env("DATABASE_URL") }
+model User { id String @id @default(cuid()) email String @unique createdAt DateTime @default(now()) }
+model Service { id String @id @default(cuid()) slug String @unique title String description String capabilities Json createdAt DateTime @default(now()) updatedAt DateTime @updatedAt }
+model Project { id String @id @default(cuid()) slug String @unique name String sector String summary String result String media ProjectMedia[] createdAt DateTime @default(now()) updatedAt DateTime @updatedAt }
+model ProjectMedia { id String @id @default(cuid()) url String alt String projectId String project Project @relation(fields:[projectId],references:[id],onDelete: Cascade) }
+model Testimonial { id String @id @default(cuid()) quote String name String role String videoUrl String? createdAt DateTime @default(now()) }
+model TeamMember { id String @id @default(cuid()) name String role String bio String imageUrl String? createdAt DateTime @default(now()) }
+model Lead { id String @id @default(cuid()) name String email String phone String? company String? service String? message String createdAt DateTime @default(now()) }

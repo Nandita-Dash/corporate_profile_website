@@ -1,0 +1,2 @@
+import { NextResponse } from 'next/server'; import { leadSchema } from '@/lib/validation'
+export async function POST(request:Request){try{const body=await request.json();const parsed=leadSchema.safeParse(body);if(!parsed.success)return NextResponse.json({error:'Please check the submitted fields.'},{status:400});if(parsed.data.website)return NextResponse.json({ok:true});console.log('Lead received; connect persistence/CRM via this route.');return NextResponse.json({ok:true},{status:201})}catch{return NextResponse.json({error:'Invalid request.'},{status:400})}}

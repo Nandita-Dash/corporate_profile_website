@@ -1,0 +1,1 @@
+export function SectionHeading({eyebrow,title,copy}:{eyebrow:string;title:string;copy?:string}){return <div className="max-w-3xl"><p className="eyebrow">{eyebrow}</p><h2 className="display mt-4">{title}</h2>{copy&&<p className="mt-6 max-w-xl text-lg leading-8 text-ink/60">{copy}</p>}</div>}
